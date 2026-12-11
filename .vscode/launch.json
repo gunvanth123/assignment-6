@@ -1,0 +1,45 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+
+
+
+
+        {
+            "type": "chrome",
+            "request": "launch",
+            "name": "Launch Chrome against localhost",
+            "url": "http://localhost:8080",
+            "webRoot": "${workspaceFolder}"
+        }
+    ]
+}[
+    {
+        "name": "Spice Garden",
+        "category": "South Indian",
+        "location": "Vijayawada"
+    },
+    {
+        "name": "Food Palace",
+        "category": "North Indian",
+        "location": "Hyderabad"
+    },
+    {
+        "name": "Pizza Corner",
+        "category": "Fast Food",
+        "location": "Coimbatore"
+    },
+    {
+        "name": "Tasty Bites",
+        "category": "Chinese",
+        "location": "Chennai"
+    },
+    {
+        "name": "Green Leaf",
+        "category": "Vegetarian",
+        "location": "Madurai"
+    }
+]
